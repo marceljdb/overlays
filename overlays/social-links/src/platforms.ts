@@ -76,7 +76,7 @@ const platforms = new Map<string, Platform>([
 
 /** The platform for a config id. An unknown one shows the globe, named by its raw id. */
 export function platformOf(id: string): Platform {
-  const key = id.trim().toLowerCase().replace(/\\s+/g, "");
+  const key = id.trim().toLowerCase();
   const known = platforms.get(key);
   return known ?? { title: id.trim(), icon: GLOBE };
 }
